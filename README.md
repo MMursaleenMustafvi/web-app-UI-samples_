@@ -5,7 +5,7 @@ A curated collection of modern, production-ready UI designs for web applications
 Focused on building clean, scalable, and user-centered interfaces for real-world products.
 
 ---
-
+---
 ##  About
 
 This repository contains multiple **UI/UX design samples** built using HTML, CSS, and JavaScript.
